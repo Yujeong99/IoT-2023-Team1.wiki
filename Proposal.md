@@ -9,4 +9,5 @@ The project aims to create a service that enables indoor location tracking withi
 + Based on this data, distances and routes will be calculated to provide users in the user mode with the ability to track their own location and receive navigation services.
 
 # 3. Destination, Waypoints, and Routes
-We randomly selected 5 destinations and set corridors and stairs as waypoints. We will use the Dijkstra algorithm to find the shortest path and measure the distance.
+We randomly selected 5 destinations and set corridors and stairs as waypoints.
+We will use the Dijkstra algorithm to find the shortest path and measure the distance.
