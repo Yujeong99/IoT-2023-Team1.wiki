@@ -1,5 +1,5 @@
 ### 11th Week [5/11 - 5/17]
-### The First Meeting (Offline): 05/15 Mon.
+### The First Meeting (Offline): 05/15 Monday
 
 ## 1. Choosing Positioning Techniques
 + Fingerpriting: a technique used to determine the location of a device based on its interaction with Wi-Fi access points. It relies on the unique characteristics of Wi-Fi signals and their variations in signal strength, quality, and other parameters at different locations.
