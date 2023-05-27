@@ -17,9 +17,8 @@ We explained how we carried out our respective roles and had a Q&A session regar
 
 ## 3. Role of each member
 + 임인범: Implement RP data storage and current location retrieval.
-
-+ 정유정: Create simplified diagrams for the user app and admin app, and write a wiki.
 + 이민기: Reconfigure transmitted JSON values, utilize sensors for distance measurement.
-+ 김지원: Modify the user app interface, make adjustments to the admin app.
 + 조윤상: Create a node graph for each location.
++ 정유정: Create simplified diagrams for the user app and admin app, and write a wiki.
++ 김지원: Modify the user app interface, make adjustments to the admin app.
 + Future implementation: Differentiate direction using gyroscope sensors, perform pathfinding and distance measurement using the Dijkstra algorithm.Combining the algorithm function with input parameters, etc.
