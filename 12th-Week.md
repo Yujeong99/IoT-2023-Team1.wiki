@@ -9,15 +9,9 @@
 + 김지원: Design two UIs of admin and user app
 
 ## 2. Description and feedback on each individual's tasks:
-+ 임인범: 
-
-+ 이민기:
+We explained how we carried out our respective roles and had a Q&A session regarding the code we uploaded on GitHub, focusing on the parts that required clarification. We also discussed the points that needed improvement before the next meeting, taking into consideration what might be needed in the future.
 ![Screenshot_20230518-151735_sensing](https://github.com/Yujeong99/IoT-2023-Team1/assets/84388220/a915ab8f-1365-4582-8b78-174fed08d902)
-+ 조윤상:
-
-+ 정유정:
 ![4F](https://github.com/Yujeong99/IoT-2023-Team1/assets/84388220/8531d7e9-7768-46bf-8af8-9fc201ea4204)
-+ 김지원: 
 ![image](https://github.com/Yujeong99/IoT-2023-Team1/assets/84388220/3b7d6bcb-1358-40f8-99e9-927c5a34c466)
 
 ## 3. Role of each member
