@@ -10,6 +10,10 @@
 
 ## 2. Description and feedback on each individual's tasks:
 We explained how we carried out our respective roles and had a Q&A session regarding the code we uploaded on GitHub, focusing on the parts that required clarification.(It was a similar way to last week.) We shared the difficulties we encountered during implementation and discussed areas where we felt modifications were necessary. By doing so, we made several decisions together.We primarily discussed distance calculations, weights, and the use of gyroscopes.
+![20230522_133330](https://github.com/Yujeong99/IoT-2023-Team1/assets/84388220/4eefdfde-fb2a-4780-b0d0-bacfabd7a955)
+![image](https://github.com/Yujeong99/IoT-2023-Team1/assets/84388220/6dba921b-1789-4aa4-ac8a-a3d77b091b32)
+![image](https://github.com/Yujeong99/IoT-2023-Team1/assets/84388220/92ebf38c-798a-484b-8ffc-78cecdc72e48)
+
 
 ## 3. Role of each member
 + 임인범: Implement RP data storage and current location retrieval.
